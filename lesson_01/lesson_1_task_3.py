@@ -1,7 +1,7 @@
-def input():
-    first_name = "Nikita"
-    last_name = "Bersenev"
-    print("Вас зовут:" + last_name, first_name)
+def get_user_info():
+    first_name = input("Введите имя: ")
+    last_name = input("Введите фамилию: ")
+    print(f"Вас зовут: {last_name} {first_name}")
 
 
-input()
+get_user_info()
